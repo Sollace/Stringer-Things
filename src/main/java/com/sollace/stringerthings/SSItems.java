@@ -13,12 +13,9 @@ import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
 import net.minecraft.util.Util;
-import net.minecraft.world.item.AxeItem;
 import net.minecraft.world.item.CreativeModeTabs;
-import net.minecraft.world.item.HoeItem;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.Items;
-import net.minecraft.world.item.ShovelItem;
 import net.minecraft.world.item.enchantment.Enchantment;
 import net.minecraft.world.item.enchantment.Enchantments;
 import net.minecraft.world.item.enchantment.ItemEnchantments;
@@ -41,10 +38,10 @@ public interface SSItems {
     });
 
     Item STRING_SWORD = register("string_sword", settings -> new Item(makeSilky(settings, 1).sword(SSMaterials.TOOL_MATERIAL, 3, -2.4F)));
-    Item STRING_SHOVEL = register("string_shovel", settings -> new ShovelItem(SSMaterials.TOOL_MATERIAL, 1.5F, -3, makeSilky(settings, 2)));
+    Item STRING_SHOVEL = register("string_shovel", settings -> new Item(makeSilky(settings, 2).shovel(SSMaterials.TOOL_MATERIAL, 1.5F, -3)));
     Item STRING_PICKAXE = register("string_pickaxe", settings -> new Item(makeSilky(settings, 2).pickaxe(SSMaterials.TOOL_MATERIAL, 1, -2.8F)));
-    Item STRING_AXE = register("string_axe", settings -> new AxeItem(SSMaterials.TOOL_MATERIAL, 7, -3.2F, makeSilky(settings, 2)));
-    Item STRING_HOE = register("string_hoe", settings -> new HoeItem(SSMaterials.TOOL_MATERIAL, -1, -2, makeSilky(settings, 3)) {});
+    Item STRING_AXE = register("string_axe", settings -> new Item(makeSilky(settings, 2).axe(SSMaterials.TOOL_MATERIAL, 7, -3.2F)));
+    Item STRING_HOE = register("string_hoe", settings -> new Item(makeSilky(settings, 3).hoe(SSMaterials.TOOL_MATERIAL, -1, -2)));
     Item STRING_SPEAR = register("string_spear", settings -> new Item(makeSilky(settings, 3).spear(SSMaterials.TOOL_MATERIAL,
             0.65F, 0.1F, 0.175F,
             20, 4,

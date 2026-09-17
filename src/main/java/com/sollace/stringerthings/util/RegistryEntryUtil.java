@@ -106,8 +106,8 @@ public final class RegistryEntryUtil {
         }
 
         @Override
-        public boolean canSerializeIn(HolderOwner<T> owner) {
-            return this.owner != null && (this.owner == owner || this.owner.canSerializeIn(owner));
+        public boolean canSerializeIn(HolderOwner<T> context) {
+            return this.owner != null && context.canSerialize(owner);
         }
 
         @Override

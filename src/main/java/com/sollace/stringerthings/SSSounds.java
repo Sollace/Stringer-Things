@@ -7,7 +7,7 @@ import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
 
 public interface SSSounds {
-    Reference<SoundEvent> ITEM_ARMOR_EQUIP_STRING = registerReference("item.armor.equip_sring");
+    Reference<SoundEvent> ITEM_ARMOR_EQUIP_STRING = registerReference("item.armor.equip_string");
 
     private static Reference<SoundEvent> registerReference(String name) {
         Identifier id = StringerThings.id(name);
