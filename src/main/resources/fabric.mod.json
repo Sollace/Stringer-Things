@@ -19,6 +19,9 @@
   "entrypoints": {
   	"main": [
       "com.sollace.stringerthings.StringerThings"
+    ],
+    "fabric-datagen": [
+      "com.sollace.stringerthings.datagen.Datagen"
     ]
   },
   "depends": {

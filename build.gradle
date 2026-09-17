@@ -29,6 +29,13 @@ loom {
     accessWidenerPath = file('src/main/resources/stringerthings.aw')
 }
 
+fabricApi {
+    configureDataGeneration {
+        modId = 'stringerthings'
+        client = true
+    }
+}
+
 reckon {
     scopeFromProp()
     stageFromProp('beta', 'rc', 'final')
